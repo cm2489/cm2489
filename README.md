@@ -1,6 +1,6 @@
 ### Colby Maxwell
 
-Ex-SaaS AE pivoting to Deployment Strategist & Solutions roles. Directing AI coding agents on Oravan (oravan.org · MCP) · DC / Remote / NYC / Austin
+AI Engineer building (oravan.org · MCP) | Ex-SaaS AE pivoting to Deployment Strategist & Solutions roles | DC / Remote / NYC / Austin
 
 **[Oravan](https://oravan.org)** · [code](https://github.com/cm2489/oravan)  
 A free, nonpartisan guide to Congress in English and Spanish: find your members, read active bills in plain language, and make the call.
